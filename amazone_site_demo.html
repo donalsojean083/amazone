@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ht">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amazone — Platfòm Travay</title>
+<style>
+:root{--navy:#071b52;--blue:#1257c8;--gold:#ffd33d;--red:#d92738;--ink:#14213d;--muted:#65718a;--bg:#f3f6fc}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:linear-gradient(120deg,#061747,#1257c8);color:white;padding:22px 5%;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{font-size:27px;font-weight:900;letter-spacing:1px}.brand span{color:var(--gold)}
+nav a{color:white;text-decoration:none;margin:0 9px;font-weight:700;font-size:14px}
+.hero{padding:48px 5%;background:linear-gradient(120deg,#0a225f,#1768db);color:white;text-align:center}
+.hero h1{font-size:clamp(30px,5vw,50px);margin:0 0 12px}.hero p{font-size:17px;max-width:720px;margin:0 auto 22px;line-height:1.5}
+.btn{border:0;border-radius:10px;background:var(--gold);color:#17234a;font-weight:800;padding:13px 20px;cursor:pointer}
+main{max-width:1120px;margin:28px auto;padding:0 18px}.notice{background:#fff7d9;border:1px solid #f0d36b;border-radius:12px;padding:14px 16px;line-height:1.5;margin-bottom:24px}
+h2{color:var(--navy);margin:30px 0 14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:15px}
+.card{background:white;border-radius:15px;padding:19px;box-shadow:0 5px 18px #10285b12;border:1px solid #e4eaf5}
+.vip{border-top:5px solid var(--blue)}.vip h3{font-size:23px;color:var(--blue);margin:0 0 9px}.price{font-size:25px;font-weight:900;color:#bd2634}.small{font-size:13px;color:var(--muted);line-height:1.45}
+table{width:100%;border-collapse:collapse;background:white;border-radius:12px;overflow:hidden;box-shadow:0 5px 18px #10285b12}
+th,td{text-align:left;padding:13px;border-bottom:1px solid #e8edf6}th{background:#102d78;color:white}td{font-size:14px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:15px}.secondary{background:#e8efff;color:#123b8c}
+section{margin-bottom:30px}.panel{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:15px}
+input,select{width:100%;padding:12px;border:1px solid #ccd6e8;border-radius:9px;margin:7px 0 12px;font-size:15px}
+label{font-weight:700;font-size:14px}.formbtn{width:100%;background:var(--blue);color:white;border:0;border-radius:9px;padding:13px;font-weight:800;cursor:pointer}
+footer{text-align:center;padding:25px;background:#071747;color:#dce7ff;font-size:13px;line-height:1.6}
+#message{margin-top:12px;color:#1257c8;font-weight:700}
+@media(max-width:600px){nav{width:100%}nav a{display:inline-block;margin:7px 8px 0 0}.hero{padding:36px 18px}th,td{padding:10px 7px;font-size:12px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">AMAZONE<span>★</span></div>
+  <nav><a href="#akèy">Akèy</a><a href="#vip">Nivo VIP</a><a href="#travay">Travay</a><a href="#kont">Kreye kont</a><a href="#admin">Administratè</a></nav>
+</header>
+<div class="hero" id="akèy">
+  <h1>Byenveni sou AMAZONE</h1>
+  <p>Yon espas demonstrasyon pou dekouvri travay sou entènèt, suiv aktivite ou, epi aprann kijan platfòm nan fonksyone.</p>
+  <a href="#kont"><button class="btn">Kreye yon kont demonstrasyon</button></a>
+</div>
+<main>
+  <div class="notice"><strong>Enpòtan:</strong> Sa a se yon premye modèl demonstrasyon. Li poko konekte ak bank, MonCash, NatCash oswa yon sistèm peman. Pa voye lajan pou achte VIP sou baz paj sa a. Pa gen okenn revni oswa peman ki garanti.</div>
+
+  <section id="vip">
+    <h2>Nivo manm yo</h2>
+    <div class="grid">
+      <article class="card vip"><h3>VIP 1</h3><div class="price">450 G</div><p class="small">Nivo demonstrasyon · aktivite egzanp</p></article>
+      <article class="card vip"><h3>VIP 2</h3><div class="price">750 G</div><p class="small">Nivo demonstrasyon · aktivite egzanp</p></article>
+      <article class="card vip"><h3>VIP 3</h3><div class="price">1,800 G</div><p class="small">Nivo demonstrasyon · 5 aktivite egzanp</p></article>
+      <article class="card vip"><h3>VIP 4</h3><div class="price">3,200 G</div><p class="small">Nivo demonstrasyon · 5 aktivite egzanp</p></article>
+      <article class="card vip"><h3>VIP 5</h3><div class="price">5,000 G</div><p class="small">Nivo demonstrasyon · 5 aktivite egzanp</p></article>
+      <article class="card vip"><h3>VIP 6</h3><div class="price">8,000 G</div><p class="small">Nivo demonstrasyon · 5 aktivite egzanp</p></article>
+      <article class="card vip"><h3>VIP 7</h3><div class="price">10,000 G</div><p class="small">Nivo demonstrasyon · 5 aktivite egzanp</p></article>
+    </div>
+  </section>
+
+  <section id="travay">
+    <h2>Tablo aktivite yo</h2>
+    <table><thead><tr><th>Aktivite</th><th>Sa pou fè</th><th>Estati</th></tr></thead>
+    <tbody>
+      <tr><td>Travay 01</td><td>Li enfòmasyon sou sekirite sou entènèt</td><td>Egzanp</td></tr>
+      <tr><td>Travay 02</td><td>Reponn yon ti kesyon sou sèvis kliyan</td><td>Egzanp</td></tr>
+      <tr><td>Travay 03</td><td>Verifye yon lyen piblik</td><td>Egzanp</td></tr>
+      <tr><td>Travay 04</td><td>Ranpli yon ti sondaj demonstrasyon</td><td>Egzanp</td></tr>
+      <tr><td>Travay 05</td><td>Li règ kominote a</td><td>Egzanp</td></tr>
+    </tbody></table>
+    <p class="small">Aktivite sa yo se egzanp sèlman. Yo pa bay lajan nan vèsyon demonstrasyon an.</p>
+  </section>
+
+  <section id="peman">
+    <h2>Metòd peman</h2>
+    <div class="grid">
+      <article class="card"><h3>MonCash</h3><p class="price">48419411</p><p class="small">Nimewo resevwa kòm enfòmasyon. Peman pa aktive.</p></article>
+      <article class="card"><h3>NatCash</h3><p class="price">35615252</p><p class="small">Nimewo resevwa kòm enfòmasyon. Peman pa aktive.</p></article>
+    </div>
+  </section>
+
+  <section id="kont">
+    <h2>Kreye kont demonstrasyon</h2>
+    <div class="panel">
+      <div class="card">
+        <form id="signup">
+          <label>Non konplè</label><input required id="name" placeholder="Ekri non ou">
+          <label>Imèl</label><input required type="email" id="email" placeholder="egzanp@email.com">
+          <label>Chwazi nivo pou wè</label>
+          <select id="level"><option>VIP 450</option><option>VIP 750</option><option>VIP 3</option><option>VIP 4</option><option>VIP 5</option><option>VIP 6</option><option>VIP 7</option></select>
+          <button class="formbtn" type="submit">Kreye kont demonstrasyon</button>
+          <div id="message" role="status"></div>
+        </form>
+      </div>
+      <div class="card">
+        <h3>Règ ak sekirite</h3>
+        <ul class="small">
+          <li>Pa janm pataje modpas ou.</li>
+          <li>Pa mande oswa peye pou yon revni ki garanti.</li>
+          <li>Eksplike tout frè ak kondisyon anvan nenpòt peman.</li>
+          <li>Pwoteje done pèsonèl manm yo.</li>
+        </ul>
+        <p class="small">Pou mete sit la anliy, n ap bezwen yon domèn, hosting, bazdone sekirize ak verifikasyon legal/peman.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="admin">
+    <h2>Espas administratè</h2>
+    <div class="notice"><strong>Vèsyon demonstrasyon sèlman:</strong> paj sa a pa gen koneksyon administratè ni bazdone. Pa antre modpas oswa enfòmasyon prive isit la. Pou sekirize espas administratè reyèl la, fòk nou mete yon sèvè, koneksyon ak otantifikasyon, epi dwa aksè.</div>
+    <div class="grid">
+      <article class="card"><h3>Jesyon manm</h3><p class="small">Wè epi jere kont manm yo — fonksyon sa a poko konekte.</p></article>
+      <article class="card"><h3>Jesyon aktivite</h3><p class="small">Ajoute, modifye oswa fèmen aktivite — fonksyon sa a poko konekte.</p></article>
+      <article class="card"><h3>Verifikasyon peman</h3><p class="small">Verifye peman MonCash/NatCash sèlman atravè prèv ak entegrasyon ofisyèl — poko aktive.</p></article>
+    </div>
+  </section>
+</main>
+<footer>© 2026 AMAZONE · Modèl demonstrasyon<br>Pa gen peman reyèl oswa pwomès revni nan vèsyon sa a.</footer>
+<script>
+document.getElementById('signup').addEventListener('submit',function(e){
+ e.preventDefault();
+ const n=document.getElementById('name').value.trim();
+ const l=document.getElementById('level').value;
+ document.getElementById('message').textContent='Mèsi '+n+'! Kont demonstrasyon ou pare pou nivo '+l+'. Pa gen done ki te voye sou yon sèvè.';
+});
+</script>
+</body>
+</html>
